@@ -1,0 +1,175 @@
+# =============================================================================
+# Special Relativity Distilled — .gitignore  (Physis L4)
+# =============================================================================
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Distribution / Packaging
+.Python
+build/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+MANIFEST
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Jupyter Notebook ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ── NumPy / SciPy / SymPy cache ──────────────────────────────────────────────
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+
+# ── 상대론 시뮬레이션 산출물 ─────────────────────────────────────────────────
+# 로런츠 변환·불변 간격 점검, 시공간 도표, 상대론적 충돌·붕괴 궤적
+lorentz_runs/
+spacetime_diagrams/
+collision_traces/
+worldline_logs/
+invariant_checks/
+*.trajectory
+
+# ── Experiment outputs ───────────────────────────────────────────────────────
+# 생성된 그림 (각 챕터)
+# Ch1: 동시성 도표 · 마이컬슨–몰리 간섭 · 갈릴레이 vs 로런츠
+# Ch2: 로런츠 boost 시공간 도표 · 시간 지연(뮤온) · 길이 수축 · 광추
+# Ch3: 광추·인과 구조 · 4-벡터 · 속도 덧셈 · 도플러
+# Ch4: E=mc² 사고실험 · 질량 결손 · 충돌·붕괴 불변 질량
+# Ch5: 전기장 boost → 자기장 · F_μν 변환
+# Ch6: 쌍둥이 역설 세계선 · 사다리–헛간 · 벨의 우주선 · GPS 보정
+# Ch7: 상대론적 동역학 · 광행차 · 등가원리 다리
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.gif
+*.mp4
+
+# 결과 / 로그
+results/
+outputs/
+logs/
+runs/
+*.log
+*.csv
+*.tsv
+
+# ── Parameter / β·γ sweeps ───────────────────────────────────────────────────
+# 속도 β 값 sweep · γ sweep · 시점 t sweep
+sweeps/
+beta_studies/
+*.db
+*.sqlite
+*.sqlite3
+
+# ── 대규모 시뮬레이션 cache ──────────────────────────────────────────────────
+sim_cache/
+monte_carlo_cache/
+batch_results/
+
+# ── IDE / Editor ─────────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+
+# ── Documentation build ──────────────────────────────────────────────────────
+docs/_build/
+docs/generated/
+site/
+.mkdocs_cache/
+
+# ── LaTeX / 수식 PDF 빌드 ────────────────────────────────────────────────────
+# 일부 문서가 .tex 로 유도·수식 export 하는 경우 대비
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out
+*.bbl
+*.blg
+*.dvi
+*.lof
+*.lot
+
+# ── Secrets / Credentials ────────────────────────────────────────────────────
+.env.local
+.env.*.local
+secrets.py
+credentials.json
+*.pem
+*.key
+
+# ── Test / lint cache ────────────────────────────────────────────────────────
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# data/ 디렉토리 (참조 데이터 보존)
+data/
+datasets/
+raw/
+processed/
+!data/.gitkeep
